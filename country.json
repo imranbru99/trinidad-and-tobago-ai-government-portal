@@ -1,0 +1,531 @@
+{
+  "name": "Trinidad and Tobago",
+  "slug": "trinidad-and-tobago",
+  "iso2": "TT",
+  "accent": "#CE1126",
+  "capital": "Port of Spain",
+  "officialName": "Republic of Trinidad and Tobago",
+  "tagline": "Port of Spain ministries under Prime Minister Persad-Bissessar",
+  "population": "≈1.4 million",
+  "departmentsOnline": 9,
+  "languages": [
+    "English"
+  ],
+  "heroVariant": "minimal",
+  "valueProps": [
+    "Follows the Port of Spain cabinet under Kamla Persad-Bissessar",
+    "Separates Trinidad's regional corporations from the Tobago House of Assembly",
+    "Names health, education and the energy ministry"
+  ],
+  "priorityServices": [
+    "health",
+    "education",
+    "finance",
+    "security",
+    "attorney",
+    "works"
+  ],
+  "nationalFocus": "Public health clinics, SEA placement, and the finance and energy ministries in Port of Spain.",
+  "geo": {
+    "levels": [
+      "Island",
+      "Regional corporation or assembly",
+      "Community"
+    ],
+    "regions": [
+      {
+        "name": "Trinidad",
+        "districts": [
+          {
+            "name": "Port of Spain",
+            "areas": [
+              "Woodbrook",
+              "Belmont"
+            ]
+          },
+          {
+            "name": "San Fernando",
+            "areas": [
+              "San Fernando"
+            ]
+          },
+          {
+            "name": "Chaguanas",
+            "areas": [
+              "Chaguanas"
+            ]
+          },
+          {
+            "name": "Couva-Tabaquite-Talparo",
+            "areas": [
+              "Couva",
+              "Tabaquite"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Tobago",
+        "districts": [
+          {
+            "name": "Tobago House of Assembly",
+            "areas": [
+              "Scarborough",
+              "Roxborough",
+              "Crown Point"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Parliamentary republic. The president is head of state. The prime minister is the member of the House of Representatives most likely to command its confidence.",
+  "executive": "Checked 2 December 2026: Christine Kangaloo is president. Kamla Persad-Bissessar of the United National Congress has been prime minister again since May 2025.",
+  "repoDescription": "Citizen desk for Trinidad and Tobago following the Port of Spain cabinet under Prime Minister Kamla Persad-Bissessar and President Christine Kangaloo. By Imran Ahmed (imrandev.bd).",
+  "sources": [
+    "https://www.opm.gov.tt/",
+    "https://health.gov.tt/"
+  ],
+  "ministries": [
+    {
+      "slug": "health",
+      "name": "Ministry of Health",
+      "icon": "HeartPulse",
+      "description": "The health ministry runs the regional health authorities, including the North Central authority at the Couva and Mt Hope hospitals.",
+      "services": [
+        {
+          "name": "Regional health authority clinic",
+          "description": "Regional health authority clinic is handled by Ministry of Health for a resident of Trinidad and Tobago."
+        },
+        {
+          "name": "Chronic disease clinic",
+          "description": "Chronic disease clinic is handled by Ministry of Health for a resident of Trinidad and Tobago."
+        },
+        {
+          "name": "Public-health notice",
+          "description": "Public-health notice is handled by Ministry of Health for a resident of Trinidad and Tobago."
+        }
+      ],
+      "commonIssues": [
+        "Regional health authority clinic does not show the applicant in Trinidad and Tobago",
+        "Chronic disease clinic was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Health record"
+      ],
+      "documentTips": [
+        "Start Regional health authority clinic only after the identity document matches the spelling held by Ministry of Health.",
+        "Keep the receipt for Chronic disease clinic; local counters in Trinidad and Tobago ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Regional health authority clinic",
+          "steps": [
+            {
+              "title": "Confirm Regional health authority clinic",
+              "body": "Check that Ministry of Health is the body that accepts Regional health authority clinic for a resident of Trinidad and Tobago, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Regional health authority clinic. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Regional health authority clinic and save the reference number. Use it if you later ask about Public-health notice."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "education",
+      "name": "Ministry of Education",
+      "icon": "GraduationCap",
+      "description": "Education covers the SEA placement, secondary schools and the examinations unit.",
+      "services": [
+        {
+          "name": "SEA placement",
+          "description": "SEA placement is handled by Ministry of Education for a resident of Trinidad and Tobago."
+        },
+        {
+          "name": "Secondary school transfer",
+          "description": "Secondary school transfer is handled by Ministry of Education for a resident of Trinidad and Tobago."
+        },
+        {
+          "name": "CSEC result query",
+          "description": "CSEC result query is handled by Ministry of Education for a resident of Trinidad and Tobago."
+        }
+      ],
+      "commonIssues": [
+        "SEA placement does not show the applicant in Trinidad and Tobago",
+        "Secondary school transfer was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Education record"
+      ],
+      "documentTips": [
+        "Start SEA placement only after the identity document matches the spelling held by Ministry of Education.",
+        "Keep the receipt for Secondary school transfer; local counters in Trinidad and Tobago ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File SEA placement",
+          "steps": [
+            {
+              "title": "Confirm SEA placement",
+              "body": "Check that Ministry of Education is the body that accepts SEA placement for a resident of Trinidad and Tobago, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for SEA placement. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit SEA placement and save the reference number. Use it if you later ask about CSEC result query."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "finance",
+      "name": "Ministry of Finance",
+      "icon": "Banknote",
+      "description": "Finance covers the budget, the Board of Inland Revenue and customs. Official guidance names the programme, the office that accepts it, and the document that must match the civil register.",
+      "services": [
+        {
+          "name": "Board of Inland Revenue filing",
+          "description": "Board of Inland Revenue filing is handled by Ministry of Finance for a resident of Trinidad and Tobago."
+        },
+        {
+          "name": "Customs declaration",
+          "description": "Customs declaration is handled by Ministry of Finance for a resident of Trinidad and Tobago."
+        },
+        {
+          "name": "Treasury payment",
+          "description": "Treasury payment is handled by Ministry of Finance for a resident of Trinidad and Tobago."
+        }
+      ],
+      "commonIssues": [
+        "Board of Inland Revenue filing does not show the applicant in Trinidad and Tobago",
+        "Customs declaration was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Finance record"
+      ],
+      "documentTips": [
+        "Start Board of Inland Revenue filing only after the identity document matches the spelling held by Ministry of Finance.",
+        "Keep the receipt for Customs declaration; local counters in Trinidad and Tobago ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Board of Inland Revenue filing",
+          "steps": [
+            {
+              "title": "Confirm Board of Inland Revenue filing",
+              "body": "Check that Ministry of Finance is the body that accepts Board of Inland Revenue filing for a resident of Trinidad and Tobago, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Board of Inland Revenue filing. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Board of Inland Revenue filing and save the reference number. Use it if you later ask about Treasury payment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "security",
+      "name": "Ministry of National Security",
+      "icon": "Shield",
+      "description": "National security covers the police, immigration and prisons. Official guidance names the programme, the office that accepts it, and the document that must match the civil register.",
+      "services": [
+        {
+          "name": "Police certificate",
+          "description": "Police certificate is handled by Ministry of National Security for a resident of Trinidad and Tobago."
+        },
+        {
+          "name": "Passport application at immigration",
+          "description": "Passport application at immigration is handled by Ministry of National Security for a resident of Trinidad and Tobago."
+        },
+        {
+          "name": "Prison visit rule",
+          "description": "Prison visit rule is handled by Ministry of National Security for a resident of Trinidad and Tobago."
+        }
+      ],
+      "commonIssues": [
+        "Police certificate does not show the applicant in Trinidad and Tobago",
+        "Passport application at immigration was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of National Security record"
+      ],
+      "documentTips": [
+        "Start Police certificate only after the identity document matches the spelling held by Ministry of National Security.",
+        "Keep the receipt for Passport application at immigration; local counters in Trinidad and Tobago ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Police certificate",
+          "steps": [
+            {
+              "title": "Confirm Police certificate",
+              "body": "Check that Ministry of National Security is the body that accepts Police certificate for a resident of Trinidad and Tobago, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Police certificate. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Police certificate and save the reference number. Use it if you later ask about Prison visit rule."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "attorney",
+      "name": "Office of the Attorney General and Ministry of Legal Affairs",
+      "icon": "Scale",
+      "description": "The attorney general's ministry covers civil law, the registrar general and legal affairs.",
+      "services": [
+        {
+          "name": "Registrar general search",
+          "description": "Registrar general search is handled by Office of the Attorney General and Ministry of Legal Affairs for a resident of Trinidad and Tobago."
+        },
+        {
+          "name": "Company file",
+          "description": "Company file is handled by Office of the Attorney General and Ministry of Legal Affairs for a resident of Trinidad and Tobago."
+        },
+        {
+          "name": "Civil law enquiry",
+          "description": "Civil law enquiry is handled by Office of the Attorney General and Ministry of Legal Affairs for a resident of Trinidad and Tobago."
+        }
+      ],
+      "commonIssues": [
+        "Registrar general search does not show the applicant in Trinidad and Tobago",
+        "Company file was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Office of the Attorney General and Ministry of Legal Affairs record"
+      ],
+      "documentTips": [
+        "Start Registrar general search only after the identity document matches the spelling held by Office of the Attorney General and Ministry of Legal Affairs.",
+        "Keep the receipt for Company file; local counters in Trinidad and Tobago ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Registrar general search",
+          "steps": [
+            {
+              "title": "Confirm Registrar general search",
+              "body": "Check that Office of the Attorney General and Ministry of Legal Affairs is the body that accepts Registrar general search for a resident of Trinidad and Tobago, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Registrar general search. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Registrar general search and save the reference number. Use it if you later ask about Civil law enquiry."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "works",
+      "name": "Ministry of Works and Transport",
+      "icon": "Bus",
+      "description": "Works and transport cover roads, drainage and the licensing office. Official guidance names the programme, the office that accepts it, and the document that must match the civil register.",
+      "services": [
+        {
+          "name": "Licensing office transaction",
+          "description": "Licensing office transaction is handled by Ministry of Works and Transport for a resident of Trinidad and Tobago."
+        },
+        {
+          "name": "Road works notice",
+          "description": "Road works notice is handled by Ministry of Works and Transport for a resident of Trinidad and Tobago."
+        },
+        {
+          "name": "Drainage complaint",
+          "description": "Drainage complaint is handled by Ministry of Works and Transport for a resident of Trinidad and Tobago."
+        }
+      ],
+      "commonIssues": [
+        "Licensing office transaction does not show the applicant in Trinidad and Tobago",
+        "Road works notice was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Works and Transport record"
+      ],
+      "documentTips": [
+        "Start Licensing office transaction only after the identity document matches the spelling held by Ministry of Works and Transport.",
+        "Keep the receipt for Road works notice; local counters in Trinidad and Tobago ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Licensing office transaction",
+          "steps": [
+            {
+              "title": "Confirm Licensing office transaction",
+              "body": "Check that Ministry of Works and Transport is the body that accepts Licensing office transaction for a resident of Trinidad and Tobago, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Licensing office transaction. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Licensing office transaction and save the reference number. Use it if you later ask about Drainage complaint."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "agriculture",
+      "name": "Ministry of Agriculture, Land and Fisheries",
+      "icon": "Wheat",
+      "description": "Agriculture, land and fisheries are one ministry covering farms, state land and coastal fishing.",
+      "services": [
+        {
+          "name": "Farmer registration",
+          "description": "Farmer registration is handled by Ministry of Agriculture, Land and Fisheries for a resident of Trinidad and Tobago."
+        },
+        {
+          "name": "State land file",
+          "description": "State land file is handled by Ministry of Agriculture, Land and Fisheries for a resident of Trinidad and Tobago."
+        },
+        {
+          "name": "Fishing licence",
+          "description": "Fishing licence is handled by Ministry of Agriculture, Land and Fisheries for a resident of Trinidad and Tobago."
+        }
+      ],
+      "commonIssues": [
+        "Farmer registration does not show the applicant in Trinidad and Tobago",
+        "State land file was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Agriculture, Land and Fisheries record"
+      ],
+      "documentTips": [
+        "Start Farmer registration only after the identity document matches the spelling held by Ministry of Agriculture, Land and Fisheries.",
+        "Keep the receipt for State land file; local counters in Trinidad and Tobago ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Farmer registration",
+          "steps": [
+            {
+              "title": "Confirm Farmer registration",
+              "body": "Check that Ministry of Agriculture, Land and Fisheries is the body that accepts Farmer registration for a resident of Trinidad and Tobago, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Farmer registration. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Farmer registration and save the reference number. Use it if you later ask about Fishing licence."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "energy",
+      "name": "Ministry of Energy and Energy Industries",
+      "icon": "Zap",
+      "description": "Energy covers oil, gas and the regulatory files that dominate the economy. Official guidance names the programme, the office that accepts it, and the document that must match the civil register.",
+      "services": [
+        {
+          "name": "Energy licence query",
+          "description": "Energy licence query is handled by Ministry of Energy and Energy Industries for a resident of Trinidad and Tobago."
+        },
+        {
+          "name": "Local content query",
+          "description": "Local content query is handled by Ministry of Energy and Energy Industries for a resident of Trinidad and Tobago."
+        },
+        {
+          "name": "Fuel notice",
+          "description": "Fuel notice is handled by Ministry of Energy and Energy Industries for a resident of Trinidad and Tobago."
+        }
+      ],
+      "commonIssues": [
+        "Energy licence query does not show the applicant in Trinidad and Tobago",
+        "Local content query was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Energy and Energy Industries record"
+      ],
+      "documentTips": [
+        "Start Energy licence query only after the identity document matches the spelling held by Ministry of Energy and Energy Industries.",
+        "Keep the receipt for Local content query; local counters in Trinidad and Tobago ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Energy licence query",
+          "steps": [
+            {
+              "title": "Confirm Energy licence query",
+              "body": "Check that Ministry of Energy and Energy Industries is the body that accepts Energy licence query for a resident of Trinidad and Tobago, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Energy licence query. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Energy licence query and save the reference number. Use it if you later ask about Fuel notice."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "social",
+      "name": "Ministry of Social Development and Family Services",
+      "icon": "HandHeart",
+      "description": "Social development covers public assistance, disability grants and senior citizens' pensions.",
+      "services": [
+        {
+          "name": "Public assistance",
+          "description": "Public assistance is handled by Ministry of Social Development and Family Services for a resident of Trinidad and Tobago."
+        },
+        {
+          "name": "Disability grant",
+          "description": "Disability grant is handled by Ministry of Social Development and Family Services for a resident of Trinidad and Tobago."
+        },
+        {
+          "name": "Senior citizens pension",
+          "description": "Senior citizens pension is handled by Ministry of Social Development and Family Services for a resident of Trinidad and Tobago."
+        }
+      ],
+      "commonIssues": [
+        "Public assistance does not show the applicant in Trinidad and Tobago",
+        "Disability grant was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Social Development and Family Services record"
+      ],
+      "documentTips": [
+        "Start Public assistance only after the identity document matches the spelling held by Ministry of Social Development and Family Services.",
+        "Keep the receipt for Disability grant; local counters in Trinidad and Tobago ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Public assistance",
+          "steps": [
+            {
+              "title": "Confirm Public assistance",
+              "body": "Check that Ministry of Social Development and Family Services is the body that accepts Public assistance for a resident of Trinidad and Tobago, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Public assistance. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Public assistance and save the reference number. Use it if you later ask about Senior citizens pension."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
